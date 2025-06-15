@@ -216,10 +216,10 @@ npm install
 
 Once the development environment is running:
 
-1. **Explore the codebase**: Review [Component Architecture](../architecture/components.md)
-2. **Understand data flow**: Read [State Management](../architecture/state-management.md)
-3. **Review features**: Check [Weather System](../features/weather.md) and [Settings System](../features/settings.md)
-4. **Development workflow**: See [Development Setup](setup.md) for advanced configuration
+1. **Explore the codebase**: Review [Component Architecture](Architecture-Components)
+2. **Understand data flow**: Read [State Management](Architecture-State-Management)
+3. **Review features**: Check [Weather System](Features-Weather) and [Settings System](Features-Settings)
+4. **Development workflow**: See [Development Setup](Development-Setup) for advanced configuration
 
 The application is now ready for development with full weather functionality, responsive design, and modern React patterns.
 
@@ -245,10 +245,10 @@ The application is now ready for development with full weather functionality, re
 
 Once you have the application running:
 
-1. **Explore the Code**: See [Component Structure](../architecture/components.md)
-2. **Understand the Features**: Check [Weather System](../features/weather.md)
-3. **Set Up Development Tools**: Review [Development Setup](setup.md)
-4. **Learn the Architecture**: Read [System Overview](../architecture/overview.md)
+1. **Explore the Code**: See [Component Structure](Architecture-Components)
+2. **Understand the Features**: Check [Weather System](Features-Weather)
+3. **Set Up Development Tools**: Review [Development Setup](Development-Setup)
+4. **Learn the Architecture**: Read [System Overview](Architecture-Overview)
 
 ## Available Scripts
 
