@@ -103,4 +103,4 @@ WeatherTunes requires specific environment variables and development tools:
 
 This documentation explains both project-specific implementation and general web development concepts. Each section includes working code examples extracted from the actual codebase.
 
-For rapid codebase context during development, reference the [AI Codebase Index](../AI_CODEBASE_INDEX.md).
+For rapid codebase context during development, reference the [AI Codebase Index](https://github.com/BS-CS410/WeatherTunes/blob/main/AI_CODEBASE_INDEX.md).

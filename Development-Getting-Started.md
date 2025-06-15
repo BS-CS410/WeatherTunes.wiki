@@ -217,14 +217,17 @@ npm install
 Once the development environment is running successfully:
 
 ### 1. Explore the Codebase
+
 - **Component Architecture**: Review [Component Architecture](Architecture-Components) to understand React component organization and patterns
 - **System Overview**: Read [System Overview](Architecture-Overview) for high-level architecture and technology stack
 
 ### 2. Understand Data Flow
+
 - **State Management**: Read [State Management](Architecture-State-Management) to learn how data flows through the application
 - **Development Workflow**: See [Development Setup](Development-Setup) for advanced configuration and tools
 
 ### 3. Review Core Features
+
 - **Weather System**: Check [Weather System](Features-Weather) to understand OpenWeatherMap API integration
 - **Settings System**: Explore [Settings System](Features-Settings) for user preferences and localStorage patterns
 
