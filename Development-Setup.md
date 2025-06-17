@@ -78,7 +78,7 @@ dist/
 npm run dev
 ```
 
-- Starts Vite dev server on http://localhost:5173
+- Starts Vite dev server on http://127.0.0.1:5173
 - Hot module replacement enabled
 - TypeScript type checking
 - Tailwind CSS compilation

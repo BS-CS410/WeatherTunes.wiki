@@ -150,7 +150,7 @@ App.tsx (routing)
 
 ## Development Environment
 
-**Development Server** - `npm run dev` starts Vite development server with hot module replacement on localhost:5173.
+**Development Server** - `npm run dev` starts Vite development server with hot module replacement on 127.0.0.1:5173.
 
 **Production Build** - `npm run build` compiles TypeScript and creates optimized static files for deployment.
 

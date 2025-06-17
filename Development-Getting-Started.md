@@ -91,7 +91,7 @@ npm run dev
 
 This command:
 
-- Starts Vite development server (usually http://localhost:5173)
+- Starts Vite development server (usually http://127.0.0.1:5173)
 - Enables Hot Module Replacement (HMR) for instant code updates
 - Provides TypeScript type checking
 - Enables Tailwind CSS compilation
